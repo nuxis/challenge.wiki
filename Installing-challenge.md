@@ -1,6 +1,8 @@
 **Work in progress**
 
-* Use postgresql databases
-* Have python3 and python3-pip installed
+* Use postgresql databases (`apt install postgresql libpq-dev`)
+* Have python3 and python3-pip installed (`apt install python3-pip`)
 * git clone
-* `python3 -m venv env` inside project directory
+* cd to project directory
+* create virtual environment (`python3 -m venv env`)
+* activate virtual environment (`source env/bin/activate`)
