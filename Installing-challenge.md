@@ -13,4 +13,5 @@
 * set up SQL, migrate (`DJANGO_SETTINGS_MODULE='challenge.settings.prod' make migrate`)
 * gather static files (`make collect_static`)
 * set up webserver
+  * [[example config for apache2 on debian|Apache2-with-mod_wsgi]]
   * remember to use HTTPS, we're dependent on passwords/secrets and many of our users use wifi while solving the challenge
