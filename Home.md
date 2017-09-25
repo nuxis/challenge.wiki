@@ -1,3 +1,4 @@
 Welcome to the challenge wiki!
 
-* [[Tips for installing challenge 0.1|Installing-challenge-0.1]]
+* [[New installation walkthrough|Installing-challenge]]
+* [[Old installation walkthrough|Installing-challenge-0.1]]
