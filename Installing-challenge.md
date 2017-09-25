@@ -13,3 +13,4 @@
 * set up SQL, migrate (`DJANGO_SETTINGS_MODULE='challenge.settings.prod' make migrate`)
 * gather static files (`make collect_static`)
 * set up webserver
+  * remember to use HTTPS, we're dependent on passwords and many of our users use wifi while solving the challenge
