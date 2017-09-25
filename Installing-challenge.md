@@ -10,3 +10,5 @@
 * set up database (create user and db)
 * set up project settings (`cp challenge/settings/prod_example.py challenge/settings/prod.py` and `sensible-editor challenge/settings/prod.py`)
 * set up SQL, migrate (`DJANGO_SETTINGS_MODULE='challenge.settings.prod' make migrate`)
+* gather static files (`make collect_static`)
+* set up webserver
