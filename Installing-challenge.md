@@ -1,10 +1,11 @@
 **Work in progress**
 
 * Use postgresql databases (`apt install postgresql libpq-dev`)
-* Have python3 and python3-pip installed (`apt install python3-pip`)
+* Have python3 and python3-pip installed (`apt install python3-pip python3-venv`)
+  * also python3-venv if you don't create virtualenvs some other way
 * git clone
 * cd to project directory
-* create virtual environment (`python3 -m venv env`)
+* create virtual environment (`make env`)
 * activate virtual environment (`source env/bin/activate`)
 * install dependencies (`make prod`)
 * set up database (create user and db)
