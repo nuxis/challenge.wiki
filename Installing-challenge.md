@@ -1,5 +1,8 @@
 **Work in progress**
 
+We use postgresql, python3, django, redis and celery.
+
+
 * Use postgresql databases (`apt install postgresql libpq-dev`)
 * Have python3 and python3-pip installed (`apt install python3-pip python3-venv`)
   * also python3-venv if you don't create virtualenvs some other way
@@ -15,3 +18,5 @@
 * set up webserver
   * [[example config for apache2 on debian|Apache2-with-mod_wsgi]]
   * remember to use HTTPS, we're dependent on passwords/secrets and many of our users use wifi while solving the challenge
+* install redis (`redis-server`)
+* set up celery 
