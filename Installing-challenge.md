@@ -19,4 +19,8 @@ We use postgresql, python3, django, redis and celery.
   * [[example config for apache2 on debian|Apache2-with-mod_wsgi]]
   * remember to use HTTPS, we're dependent on passwords/secrets and many of our users use wifi while solving the challenge
 * install redis (`redis-server`)
-* set up celery 
+* set up celery
+  * based on http://docs.celeryproject.org/en/latest/userguide/daemonizing.html#usage-systemd
+  * see [[examples|celery-config]]
+  * reload systemctl-daemon (`systemctl reload-daemon`)
+  * start celery (`systemctl start celery-challenge`)
